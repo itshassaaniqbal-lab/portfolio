@@ -232,7 +232,10 @@ export default function Home() {
         <div className="hero-orbit orbit-b" aria-hidden="true" />
         <div className="portrait-stage" aria-hidden="true">
           <div className="portrait-halo" />
-          <img src="/hassaan-portrait.png" alt="" />
+          <picture>
+            <source media="(max-width: 900px)" srcSet="/hassaan-mobile.png" />
+            <img src="/hassaan-portrait.png" alt="" />
+          </picture>
           <div className="portrait-scan" />
           <span className="portrait-label">OBJECT / 001</span>
         </div>
