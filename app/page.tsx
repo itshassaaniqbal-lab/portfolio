@@ -9,6 +9,7 @@ const projects = [
     type: "Aesthetic medicine / 2026",
     description: "A clinical experience with editorial nerve — engineered to turn curiosity into booked consultations.",
     url: "https://itshassaaniqbal-lab.github.io/rizthetics-hair-exosome",
+    image: "/project-rizthetics.jpg",
     tone: "acid",
   },
   {
@@ -17,6 +18,7 @@ const projects = [
     type: "Dental care / 2026",
     description: "A calm, precise digital presence that makes premium dental care feel human and approachable.",
     url: "https://itshassaaniqbal-lab.github.io/Alina-Dentist/",
+    image: "/project-alina.jpg",
     tone: "ice",
   },
   {
@@ -25,6 +27,7 @@ const projects = [
     type: "AI community / 2026",
     description: "A future-facing home for a new kind of AI collective — expressive, fast and built to pull people in.",
     url: "https://itshassaaniqbal-lab.github.io/AI-Squad-X/",
+    image: "/project-ai-squad.jpg",
     tone: "violet",
   },
   {
@@ -33,6 +36,7 @@ const projects = [
     type: "Digital product studio / 2026",
     description: "A loud, disciplined studio identity for software, apps and websites that refuse to be forgettable.",
     url: "https://itshassaaniqbal-lab.github.io/buildly-website/",
+    image: "/project-buildly-studio.jpg",
     tone: "orange",
   },
   {
@@ -41,6 +45,7 @@ const projects = [
     type: "Studio concept / 2026",
     description: "An experimental brand world built around one promise: we don’t just build websites, we build future.",
     url: "https://itshassaaniqbal-lab.github.io/buildly/",
+    image: "/project-buildly-labs.jpg",
     tone: "silver",
   },
 ];
@@ -218,6 +223,9 @@ export default function Home() {
       </header>
 
       <section className="hero" id="top">
+        <h1 className="sr-only">Hassaan Iqbal — Solo Developer</h1>
+        <img className="hero-reference" src="/hero-reference.png" alt="" aria-hidden="true" />
+        <a className="hero-reference-cta" href="#work" aria-label="Open Hassaan Iqbal's portfolio projects" />
         <canvas ref={canvasRef} className="hero-canvas" aria-hidden="true" />
         <div className="hero-grid" aria-hidden="true" />
         <div className="hero-orbit orbit-a" aria-hidden="true" />
@@ -273,11 +281,9 @@ export default function Home() {
           {projects.map((project) => (
             <a className={`project-card ${project.tone}`} href={project.url} target="_blank" rel="noreferrer" key={project.id} data-reveal>
               <div className="project-meta"><span>{project.id}</span><p>{project.type}</p><b>LIVE SITE <Arrow /></b></div>
-              <div className="project-visual" aria-hidden="true">
-                <div className="project-plane plane-one" />
-                <div className="project-plane plane-two" />
-                <div className="project-sphere" />
-                <span>{project.title.slice(0, 2)}</span>
+              <div className="project-shot">
+                <img src={project.image} alt={`${project.title} website hero section`} />
+                <span>LIVE HERO / {project.id}</span>
               </div>
               <div className="project-bottom">
                 <h3>{project.title}</h3>
