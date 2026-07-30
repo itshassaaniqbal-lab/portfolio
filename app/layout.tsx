@@ -4,6 +4,7 @@ import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
+const assetBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export const metadata: Metadata = {
   title: "Hassaan Iqbal — Solo Developer",
@@ -12,13 +13,13 @@ export const metadata: Metadata = {
     title: "Hassaan Iqbal — Solo Developer",
     description: "One developer. Zero hand-offs. Full signal.",
     type: "website",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Hassaan Iqbal — Solo Developer" }],
+    images: [{ url: `${assetBasePath}/og.png`, width: 1200, height: 630, alt: "Hassaan Iqbal — Solo Developer" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Hassaan Iqbal — Solo Developer",
     description: "One developer. Zero hand-offs. Full signal.",
-    images: ["/og.png"],
+    images: [`${assetBasePath}/og.png`],
   },
 };
 

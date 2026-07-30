@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 
+const assetPath = (path: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${path}`;
+
 const projects = [
   {
     id: "01",
@@ -9,7 +11,7 @@ const projects = [
     type: "Aesthetic medicine / 2026",
     description: "A clinical experience with editorial nerve — engineered to turn curiosity into booked consultations.",
     url: "https://itshassaaniqbal-lab.github.io/rizthetics-hair-exosome",
-    image: "/project-rizthetics.jpg",
+    image: assetPath("/project-rizthetics.jpg"),
     tone: "acid",
   },
   {
@@ -18,7 +20,7 @@ const projects = [
     type: "Dental care / 2026",
     description: "A calm, precise digital presence that makes premium dental care feel human and approachable.",
     url: "https://itshassaaniqbal-lab.github.io/Alina-Dentist/",
-    image: "/project-alina.jpg",
+    image: assetPath("/project-alina.jpg"),
     tone: "ice",
   },
   {
@@ -27,7 +29,7 @@ const projects = [
     type: "AI community / 2026",
     description: "A future-facing home for a new kind of AI collective — expressive, fast and built to pull people in.",
     url: "https://itshassaaniqbal-lab.github.io/AI-Squad-X/",
-    image: "/project-ai-squad.jpg",
+    image: assetPath("/project-ai-squad.jpg"),
     tone: "violet",
   },
   {
@@ -36,7 +38,7 @@ const projects = [
     type: "Digital product studio / 2026",
     description: "A loud, disciplined studio identity for software, apps and websites that refuse to be forgettable.",
     url: "https://itshassaaniqbal-lab.github.io/buildly-website/",
-    image: "/project-buildly-studio.jpg",
+    image: assetPath("/project-buildly-studio.jpg"),
     tone: "orange",
   },
   {
@@ -45,7 +47,7 @@ const projects = [
     type: "Studio concept / 2026",
     description: "An experimental brand world built around one promise: we don’t just build websites, we build future.",
     url: "https://itshassaaniqbal-lab.github.io/buildly/",
-    image: "/project-buildly-labs.jpg",
+    image: assetPath("/project-buildly-labs.jpg"),
     tone: "silver",
   },
 ];
@@ -224,7 +226,7 @@ export default function Home() {
 
       <section className="hero" id="top">
         <h1 className="sr-only">Hassaan Iqbal — Solo Developer</h1>
-        <img className="hero-reference" src="/hero-reference.png" alt="" aria-hidden="true" />
+        <img className="hero-reference" src={assetPath("/hero-reference.png")} alt="" aria-hidden="true" />
         <a className="hero-reference-cta" href="#work" aria-label="Open Hassaan Iqbal's portfolio projects" />
         <canvas ref={canvasRef} className="hero-canvas" aria-hidden="true" />
         <div className="hero-grid" aria-hidden="true" />
@@ -233,8 +235,8 @@ export default function Home() {
         <div className="portrait-stage" aria-hidden="true">
           <div className="portrait-halo" />
           <picture>
-            <source media="(max-width: 900px)" srcSet="/hassaan-mobile.png" />
-            <img src="/hassaan-portrait.png" alt="" />
+            <source media="(max-width: 900px)" srcSet={assetPath("/hassaan-mobile.png")} />
+            <img src={assetPath("/hassaan-portrait.png")} alt="" />
           </picture>
           <div className="portrait-scan" />
           <span className="portrait-label">OBJECT / 001</span>
