@@ -226,34 +226,29 @@ export default function Home() {
 
       <section className="hero" id="top">
         <h1 className="sr-only">Hassaan Iqbal — Solo Developer</h1>
+        <img className="hero-reference" src={assetPath("/hero-reference.png")} alt="" aria-hidden="true" />
+        <a className="hero-reference-cta" href="#work" aria-label="Open Hassaan Iqbal's portfolio projects" />
         <canvas ref={canvasRef} className="hero-canvas" aria-hidden="true" />
         <div className="hero-grid" aria-hidden="true" />
-        <div className="hero-glass glass-one" aria-hidden="true"><i /></div>
-        <div className="hero-glass glass-two" aria-hidden="true"><i /></div>
-        <div className="chrome-ring-stage" aria-hidden="true">
-          <div className="chrome-ring"><i /><b /></div>
-        </div>
-        <div className="hero-orbit orbit-a" aria-hidden="true"><i /></div>
-        <div className="hero-orbit orbit-b" aria-hidden="true"><i /></div>
+        <div className="hero-orbit orbit-a" aria-hidden="true" />
+        <div className="hero-orbit orbit-b" aria-hidden="true" />
         <div className="portrait-stage" aria-hidden="true">
           <div className="portrait-halo" />
-          <img src={assetPath("/hassaan-mobile.png")} alt="" />
+          <picture>
+            <source media="(max-width: 900px)" srcSet={assetPath("/hassaan-mobile.png")} />
+            <img src={assetPath("/hassaan-portrait.png")} alt="" />
+          </picture>
           <div className="portrait-scan" />
           <span className="portrait-label">OBJECT / 001</span>
         </div>
 
-        <div className="hero-left-plane">
-          <div className="hero-title" aria-label="Hassaan Iqbal">
-            <span className="title-hassaan">HASSAAN</span>
-            <span className="title-iqbal">IQBAL</span>
-          </div>
-          <p className="hero-role">SOLO DEVELOPER</p>
-          <a className="hero-badge magnetic" href="#work" aria-label="Explore Hassaan Iqbal's 2026 portfolio">
-            <i aria-hidden="true" />
-            <span>PORTFOLIO / 2026</span>
-            <b aria-hidden="true">↗</b>
-          </a>
+        <div className="hero-kicker"><span>Independent creative developer</span><span>Available worldwide</span></div>
+        <div className="hero-title" aria-label="Hassaan Iqbal">
+          <span className="title-hassaan">HASSAAN</span>
+          <span className="title-iqbal">IQBAL<i>®</i></span>
         </div>
+        <p className="hero-copy">I turn ambitious ideas into <em>digital experiences</em> with pulse, depth and a point of view.</p>
+        <a className="hero-cta magnetic" href="#work"><span>Explore selected work</span><b>↓</b></a>
         <div className="scroll-rail" aria-hidden="true"><span>SCROLL TO ENTER</span><i /></div>
       </section>
 
